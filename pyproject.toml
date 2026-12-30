@@ -6,3 +6,7 @@ requires-python = ">=3.10"
 
 [tool.unittest]
 test-directory = "tests"
+
+[tool.swi]
+production_authorized = false
+live_sim_authorization = false

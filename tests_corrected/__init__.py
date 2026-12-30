@@ -1,0 +1,1 @@
+"""Isolated corrected candidate tests."""

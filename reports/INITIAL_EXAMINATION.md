@@ -1,5 +1,10 @@
 # SWI-FOUNDATIONS Initial Examination
 
+Repository: `Kelronmos/SWI-FOUNDATIONS`
+Revision examined: `1002a6e42da51b5590bffab6758ea32b0fb83dc6`
+Branch: `construction/foundations-v0.1.0`
+Construction branch: `build/5.1-foundation`
+
 Date: 2026-12-30
 Environment: Termux / Android
 Workspace: SD card

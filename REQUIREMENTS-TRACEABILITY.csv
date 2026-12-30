@@ -1,0 +1,28 @@
+requirement_id,suite,requirement,implementation,test,status
+SWI-S01-01,S01,Define trust boundaries,foundations/governance.py,tests/test_build_5_1.py,IMPLEMENTED_CANDIDATE
+SWI-S02-01,S02,Reject missing evidence,foundations/governance.py,tests/test_build_5_1.py,IMPLEMENTED_CANDIDATE
+SWI-S03-01,S03,Separate roles and prohibit escalation,foundations/governance.py,tests/adversarial/test_build_5_1_adversarial.py,IMPLEMENTED_CANDIDATE
+SWI-S04-01,S04,Preserve structured evidence,foundations/evidence.py,tests/test_build_5_1.py,IMPLEMENTED_CANDIDATE
+SWI-S05-01,S05,Establish identity evidence,S05 external blocker,None,BLOCKED
+SWI-S06-01,S06,Verify device attestation,S06 external blocker,None,BLOCKED
+SWI-S07-01,S07,Bind policy content and identity,foundations/admission.py,tests/test_build_5_1.py,PARTIAL
+SWI-S08-01,S08,Bind scope and trusted time,foundations/admission.py,tests/test_build_5_1.py,IMPLEMENTED_CANDIDATE
+SWI-S09-01,S09,Verify signed human approval,S09 external blocker,None,BLOCKED
+SWI-S10-01,S10,Separate admission pipeline,foundations/admission.py,tests/test_build_5_1.py,IMPLEMENTED_CANDIDATE
+SWI-S11-01,S11,Separate authorization decision,foundations/execution.py,tests/test_build_5_1.py,IMPLEMENTED_CANDIDATE
+SWI-S12-01,S12,Consume nonce persistently,foundations/nonce.py,tests/test_build_5_1.py,IMPLEMENTED_CANDIDATE
+SWI-S13-01,S13,Check execution preconditions,foundations/execution.py,tests/test_build_5_1.py,IMPLEMENTED_CANDIDATE
+SWI-S14-01,S14,Isolate execution,foundations/execution.py,tests/test_build_5_1.py,PARTIAL
+SWI-S15-01,S15,Prevent real-world consequence,foundations/execution.py,tests/test_build_5_1.py,IMPLEMENTED_CANDIDATE
+SWI-S16-01,S16,Detect ledger tampering,foundations/evidence.py,tests/adversarial/test_build_5_1_adversarial.py,IMPLEMENTED_CANDIDATE
+SWI-S17-01,S17,Append evidence records,foundations/evidence.py,tests/test_build_5_1.py,IMPLEMENTED_CANDIDATE
+SWI-S18-01,S18,Preserve failure evidence,DEFECT-REGISTER.md,None,PARTIAL
+SWI-S19-01,S19,Create non-authorizing recovery,foundations/recovery.py,tests/test_build_5_1.py,IMPLEMENTED_CANDIDATE
+SWI-S20-01,S20,Preserve parent continuity,WORK-RESUMPTION.md,None,PARTIAL
+SWI-S21-01,S21,Preserve S9 ledger semantics,foundations/evidence.py,None,PARTIAL
+SWI-S22-01,S22,Minimize and protect data,Governance policy,None,BLOCKED
+SWI-S23-01,S23,Enforce child-first safeguards,Governance policy,None,BLOCKED
+SWI-S24-01,S24,Keep observations non-authorizing,foundations/governance.py,tests/test_build_5_1.py,IMPLEMENTED_CANDIDATE
+SWI-S25-01,S25,Execute adversarial controls,tests/adversarial/,tests/adversarial/test_build_5_1_adversarial.py,IMPLEMENTED_CANDIDATE
+SWI-S26-01,S26,Require independent review,docs/VERIFICATION_PLAN.md,None,BLOCKED
+SWI-S27-01,S27,Maintain separate sealing gate,foundations/sealing.py,tests/test_build_5_1.py,IMPLEMENTED_CANDIDATE
