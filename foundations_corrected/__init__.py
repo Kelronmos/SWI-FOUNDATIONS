@@ -1,0 +1,1 @@
+"""Corrected SWI foundation candidate."""

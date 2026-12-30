@@ -1,0 +1,1 @@
+"""SWI foundation research components."""
