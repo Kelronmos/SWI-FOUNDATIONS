@@ -17,5 +17,11 @@ jobs:
           python-version: "3.12"
       - name: Compile
         run: python3 -m compileall -q foundations foundations_corrected tests tests_corrected
-      - name: Unit and adversarial tests
+      - name: Verify exact checkout commit
+        run: |
+          git rev-parse HEAD
+          git status --porcelain
+      - name: Original unit and adversarial tests
         run: python3 -m unittest discover -s tests -t . -v
+      - name: Corrected candidate tests
+        run: python3 -m unittest discover -s tests_corrected -t . -v

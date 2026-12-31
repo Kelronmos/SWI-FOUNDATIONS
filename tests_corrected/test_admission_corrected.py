@@ -57,6 +57,13 @@ class AdmissionTests(unittest.TestCase):
         result = inspect_record(record)
         self.assertIn("device_id", result["missing_fields"])
 
+    def test_malformed_device_id_type_fails_closed(self):
+        record = self.complete_record()
+        record["device_id"] = 123
+        result = inspect_record(record)
+        self.assertEqual(result["status"], "INCOMPLETE_OR_UNKNOWN")
+        self.assertIn("device_id", result["missing_fields"])
+
 
 if __name__ == "__main__":
     unittest.main()
